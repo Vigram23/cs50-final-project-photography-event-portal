@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+
+{% block main %}
+<h2>Event RSVP Form</h2>
+<p>Fill out this quick form to reserve your spot at our upcoming event!</p>
+<form action="/" method="post">
+    <div class="form-group">
+        <input autocomplete="off" autofocus name="name" placeholder="Full Name" type="text" required>
+    </div>
+    <div class="form-group">
+        <input autocomplete="off" name="roll_number" placeholder="Roll / Registration Number" type="text" required>
+    </div>
+    <div class="form-group">
+        <input autocomplete="off" name="branch" placeholder="Branch / Department" type="text" required>
+    </div>
+    <div class="form-group">
+        <input autocomplete="off" name="phone" placeholder="Mobile Number" type="tel" required>
+    </div>
+    <button type="submit">Submit Registration</button>
+</form>
+{% endblock %}

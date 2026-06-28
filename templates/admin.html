@@ -1,0 +1,31 @@
+{% extends "layout.html" %}
+
+{% block main %}
+<h2>Admin Dashboard: Registered Attendees</h2>
+<p>Total Sign-ups: {{ registrations|length }}</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Roll No</th>
+            <th>Branch</th>
+            <th>Mobile</th>
+            <th>Time Registered</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for row in registrations %}
+        <tr>
+            <td>{{ row.id }}</td>
+            <td>{{ row.name }}</td>
+            <td>{{ row.roll_number }}</td>
+            <td>{{ row.branch }}</td>
+            <td>{{ row.phone }}</td>
+            <td>{{ row.timestamp }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
